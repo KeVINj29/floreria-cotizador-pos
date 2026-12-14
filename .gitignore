@@ -1,0 +1,23 @@
+# Python & Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# PyInstaller / Inno Setup outputs
+build/
+dist/
+*.exe
+
+# Local databases & private data
+*.db
+*.sqlite
+*.sqlite3
+PreciosFloreria.txt
+Contexto del Proyecto.txt
+*.docx
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
